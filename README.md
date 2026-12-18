@@ -17,6 +17,7 @@ frontend_apprenant/
 ├── epidemies.js
 ├── data/epidemies.json
 ├── images/veille-sanitaire.jpg
+├── images/SimplonTech.png
 └── README.md
 ```
 
