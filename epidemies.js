@@ -18,7 +18,7 @@ function afficherEpidemies() {
       dateFin = '—';
     }
 
-    if (filtre.value !== 'Toutes' && filtre.value === statut) {
+    if (filtre.value !== 'Toutes' && filtre.value !== statut) {
       continue;
     }
 
