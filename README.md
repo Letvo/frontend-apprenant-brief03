@@ -11,6 +11,7 @@ frontend_apprenant/
 ├── index.html
 ├── epidemies.html
 ├── simulation.html
+├── presentation.html
 ├── styles.css
 ├── accueil.js
 ├── epidemies.js
