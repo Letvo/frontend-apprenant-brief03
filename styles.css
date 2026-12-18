@@ -131,7 +131,6 @@ tbody tr:nth-child(even) { background: #f5f8fb; }
   padding-block: 0.85rem;
   border-top: 1px solid #d5e0eb;
   background: #fff;
-  color: #c9d2da;
-  text-shadow: 0 1px 0 black;
-  font-size: 0.9rem;
+  color: #172a40;
+  font-size: 1.1rem;
 }
