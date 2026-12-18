@@ -156,6 +156,7 @@ th, td {
 
 thead { background: #e2edf4; }
 tbody tr:nth-child(even) { background: #f5f8fb; }
+tbody tr:hover { background: #dbeafe; }
 
 .badge-active {
   padding: 0.2rem 0.6rem;
