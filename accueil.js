@@ -11,7 +11,7 @@ function afficherIndicateurs(epidemies) {
     }
 
     // On ajoute chaque nom de zone une seule fois pour éviter de la compter deux fois.
-    if (!zones.includes(epidemie.nom)) {
+    if (!zones.includes(epidemie.zone)) {
       zones.push(epidemie.zone);
     }
   }
