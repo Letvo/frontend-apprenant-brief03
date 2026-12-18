@@ -11,11 +11,13 @@ frontend_apprenant/
 ├── index.html
 ├── epidemies.html
 ├── simulation.html
+├── presentation.html
 ├── styles.css
 ├── accueil.js
 ├── epidemies.js
 ├── data/epidemies.json
 ├── images/veille-sanitaire.jpg
+├── images/SimplonTech.png
 └── README.md
 ```
 

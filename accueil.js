@@ -6,7 +6,7 @@ function afficherIndicateurs(epidemies) {
     const epidemie = epidemies[i];
 
     // Une date de fin nulle indique que l’épidémie est encore active.
-    if (epidemie.dateFin !== null) {
+    if (epidemie.dateFin === null) {
       totalActives++;
     }
 
@@ -16,32 +16,32 @@ function afficherIndicateurs(epidemies) {
     }
   }
 
-  document.querySelector('#total-epidemies').textContent = epidemies.length;
-  document.querySelector('#total-actives').textContent = totalActives;
-  document.querySelector('#total-zones').textContent = zones.length;
+  document.querySelector("#total-epidemies").textContent = epidemies.length;
+  document.querySelector("#total-actives").textContent = totalActives;
+  document.querySelector("#total-zones").textContent = zones.length;
 }
 
 async function chargerIndicateurs() {
-  const etat = document.querySelector('#etat');
-  etat.textContent = 'Chargement des données…';
+  const etat = document.querySelector("#etat");
+  etat.textContent = "Chargement des données…";
 
   try {
     // Le navigateur demande le fichier JSON au serveur HTTP qui sert la page.
-    const reponse = await fetch('data/epidemies.json');
+    const reponse = await fetch("data/epidemies.json");
     if (!reponse.ok) {
-      throw new Error('Le fichier JSON est inaccessible.');
+      throw new Error("Le fichier JSON est inaccessible.");
     }
 
     // La réponse JSON devient une valeur JavaScript que notre boucle peut parcourir.
     const epidemies = await reponse.json();
     if (!Array.isArray(epidemies)) {
-      throw new Error('Une liste de signalements est attendue.');
+      throw new Error("Une liste de signalements est attendue.");
     }
 
     afficherIndicateurs(epidemies);
-    etat.textContent = '';
+    etat.textContent = "";
   } catch {
-    etat.textContent = 'Impossible de charger les données épidémiologiques.';
+    etat.textContent = "Impossible de charger les données épidémiologiques.";
   }
 }
 

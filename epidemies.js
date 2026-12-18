@@ -18,7 +18,7 @@ function afficherEpidemies() {
       dateFin = '—';
     }
 
-    if (filtre.value !== 'Toutes' && filtre.value === statut) {
+    if (filtre.value !== 'Toutes' && filtre.value !== statut) {
       continue;
     }
 
@@ -29,6 +29,16 @@ function afficherEpidemies() {
       const cellule = document.createElement('td');
       cellule.textContent = valeurs[j];
       ligne.appendChild(cellule);
+    }
+
+    // On ajoute un badge vert seulement pour les épidémies actives.
+    if (statut === 'Active') {
+      const celluleStatut = ligne.lastElementChild;
+      celluleStatut.textContent = '';
+      const badge = document.createElement('span');
+      badge.className = 'badge-active';
+      badge.textContent = statut;
+      celluleStatut.appendChild(badge);
     }
 
     tableau.appendChild(ligne);

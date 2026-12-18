@@ -128,6 +128,14 @@ th, td {
 thead { background: #e2edf4; }
 tbody tr:nth-child(even) { background: #f5f8fb; }
 
+.badge-active {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #166534;
+  font-weight: 600;
+}
+
 .pied {
   margin-top: auto;
   padding-block: 0.85rem;
