@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Épidémies · Simplon Tech / ECDC</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="epidemies.js" defer></script>
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur barre">
+      <a class="marque" href="index.html">Simplon Tech / ECDC</a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="epidemies.html" aria-current="page">Épidémies</a>
+        <a href="simulation.html">Simulation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur">
+    <section class="intro" aria-labelledby="titre">
+      <h1 id="titre">Épidémies</h1>
+      <p>Consultez les signalements fictifs par zone et par statut.</p>
+    </section>
+
+    <div class="filtre">
+      <label for="statut">Filtrer par statut</label>
+      <select id="statut" disabled>
+        <option value="Toutes">Toutes les épidémies</option>
+        <option value="Active">Actives</option>
+        <option value="Terminée">Terminées</option>
+      </select>
+    </div>
+    <p id="etat" class="etat" role="status"></p>
+    <noscript><p>Activez JavaScript pour afficher les signalements.</p></noscript>
+
+    <div class="tableau" role="region" aria-label="Liste des signalements" tabindex="0">
+      <table aria-label="Épidémies recensées">
+        <thead>
+          <tr>
+            <th scope="col">Épidémie</th>
+            <th scope="col">Zone géographique</th>
+            <th scope="col">Début</th>
+            <th scope="col">Fin</th>
+            <th scope="col">Statut</th>
+          </tr>
+        </thead>
+        <tbody id="lignes-epidemies"></tbody>
+      </table>
+    </div>
+  </main>
+  <footer class="pied">
+    <div class="conteneur">Simplon Tech / ECDC · Support de formation CDA</div>
+  </footer>
+</body>
+</html>

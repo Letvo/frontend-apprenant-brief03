@@ -1,0 +1,136 @@
+* { box-sizing: border-box; }
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background: #f2f6fa;
+  color: #172a40;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.conteneur {
+  width: min(100% - 2rem, 64rem);
+  margin-inline: auto;
+}
+
+.entete {
+  background: #fff;
+  border-bottom: 1px solid #d5e0eb;
+}
+
+.barre, nav, .filtre {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.25rem;
+}
+
+.barre {
+  justify-content: space-between;
+  padding-block: 0.95rem;
+}
+
+.marque, nav a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.marque, [aria-current="page"] { font-weight: 700; }
+nav a:hover, [aria-current="page"] { text-decoration: underline; }
+main { padding-block: 2rem; }
+
+.intro {
+  margin-bottom: 1.75rem;
+  padding: clamp(1.25rem, 4vw, 2.75rem);
+  border-radius: 0.9rem;
+  background: linear-gradient(120deg, #10293f, #184d60);
+  color: #fff;
+}
+
+.intro-accueil {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.intro-accueil img {
+  display: block;
+  width: 110%;
+  height: 26rem;
+  border-radius: 0.6rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.65rem, 4.5vw, 2.85rem);
+  line-height: 1.15;
+}
+
+.intro p {
+  max-width: 62ch;
+  margin: 0.75rem 0 0;
+}
+
+h2 { margin: 0 0 0.75rem; }
+
+.indicateurs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.8rem;
+  margin: 0;
+}
+
+.indicateurs div, .bloc, .tableau {
+  border: 1px solid #d5e0eb;
+  border-radius: 0.7rem;
+  background: #fff;
+}
+
+.indicateurs div, .bloc { padding: 1rem 1.25rem; }
+.bloc p { max-width: 68ch; }
+
+dd {
+  margin: 0;
+  color: #12516b;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+select {
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #92a6ba;
+  border-radius: 0.35rem;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+.etat { margin: 0; }
+.etat:not(:empty) { margin-block: 0.65rem; }
+.tableau { overflow: visible; }
+
+table {
+  width: 100%;
+  min-width: 38rem;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 0.65rem 0.9rem;
+  text-align: left;
+}
+
+thead { background: #e2edf4; }
+tbody tr:nth-child(even) { background: #f5f8fb; }
+
+.pied {
+  margin-top: auto;
+  padding-block: 0.85rem;
+  border-top: 1px solid #d5e0eb;
+  background: #fff;
+  color: #c9d2da;
+  font-size: 0.9rem;
+}
