@@ -1,56 +1,69 @@
 <!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Accueil · Simplon Tech / ECDC</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="accueil.js" defer></script>
-</head>
-<body>
-  <header class="entete">
-    <div class="conteneur barre">
-      <a class="marque" href="index.html">Simplon Tech / ECDC</a>
-      <nav aria-label="Navigation principale">
-        <a href="index.html" aria-current="page">Accueil</a>
-        <a href="epidemies.html">Épidémies</a>
-        <a href="simulation.html">Simulation</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="conteneur">
-    <section class="intro intro-accueil" aria-labelledby="titre">
-      <div>
-        <h1 id="titre">Surveillance épidémiologique</h1>
-        <p>Dans cette mise en situation, Simplon Tech développe un portail de suivi pour le Centre européen de prévention et de contrôle des maladies (ECDC). Les signalements sont fictifs.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accueil · Simplon Tech / ECDC</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="accueil.js" defer></script>
+  </head>
+  <body>
+    <header class="entete">
+      <div class="conteneur barre">
+        <a class="marque" href="index.html">Simplon Tech / ECDC</a>
+        <nav aria-label="Navigation principale">
+          <a href="index.html" aria-current="page">Accueil</a>
+          <a href="presentation.html">Présentation</a>
+          <a href="epidemies.html">Épidémies</a>
+          <a href="simulation.html">Simulation</a>
+        </nav>
       </div>
-      <img src="/images/veille-sanitaire.jpg" width="1536" height="1024"
-           alt="Image">
-    </section>
+    </header>
 
-    <section aria-labelledby="titre-indicateurs">
-      <h2 id="titre-indicateurs">Vue d’ensemble</h2>
-      <p id="etat" class="etat" role="status"></p>
-      <noscript><p>Activez JavaScript pour afficher les indicateurs.</p></noscript>
-      <dl class="indicateurs">
+    <main class="conteneur">
+      <section class="intro intro-accueil" aria-labelledby="titre">
         <div>
-          <dt>Épidémies recensées</dt>
-          <dd id="total-epidemies">—</dd>
+          <h1 id="titre">Surveillance épidémiologique</h1>
+          <p>
+            Dans cette mise en situation, Simplon Tech développe un portail de
+            suivi pour le Centre européen de prévention et de contrôle des
+            maladies (ECDC). Les signalements sont fictifs.
+          </p>
         </div>
-        <div>
-          <dt>Épidémies actives</dt>
-          <dd id="total-actives">—</dd>
-        </div>
-        <div>
-          <dt>Zones géographiques</dt>
-          <dd id="total-zones">—</dd>
-        </div>
-      </dl>
-    </section>
-  </main>
-  <footer class="pied">
-    <div class="conteneur">Simplon Tech / ECDC · Support de formation CDA</div>
-  </footer>
-</body>
+        <img
+          src="/images/veille-sanitaire.jpg"
+          width="1536"
+          height="1024"
+          alt="Image"
+        />
+      </section>
+
+      <section aria-labelledby="titre-indicateurs">
+        <h2 id="titre-indicateurs">Vue d’ensemble</h2>
+        <p id="etat" class="etat" role="status"></p>
+        <noscript
+          ><p>Activez JavaScript pour afficher les indicateurs.</p></noscript
+        >
+        <dl class="indicateurs">
+          <div>
+            <dt>Épidémies recensées</dt>
+            <dd id="total-epidemies">—</dd>
+          </div>
+          <div>
+            <dt>Épidémies actives</dt>
+            <dd id="total-actives">—</dd>
+          </div>
+          <div>
+            <dt>Zones géographiques</dt>
+            <dd id="total-zones">—</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+    <footer class="pied">
+      <div class="conteneur">
+        Simplon Tech / ECDC · Support de formation CDA
+      </div>
+    </footer>
+  </body>
 </html>
