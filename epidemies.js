@@ -31,6 +31,16 @@ function afficherEpidemies() {
       ligne.appendChild(cellule);
     }
 
+    // On ajoute un badge vert seulement pour les épidémies actives.
+    if (statut === 'Active') {
+      const celluleStatut = ligne.lastElementChild;
+      celluleStatut.textContent = '';
+      const badge = document.createElement('span');
+      badge.className = 'badge-active';
+      badge.textContent = statut;
+      celluleStatut.appendChild(badge);
+    }
+
     tableau.appendChild(ligne);
     nombreAffiche++;
   }
