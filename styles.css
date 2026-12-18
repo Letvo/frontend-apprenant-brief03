@@ -37,8 +37,22 @@ body {
   text-decoration: none;
 }
 
+nav a {
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.4rem;
+}
+
 .marque, [aria-current="page"] { font-weight: 700; }
-nav a:hover, [aria-current="page"] { text-decoration: underline; }
+nav a:hover, [aria-current="page"] { 
+  text-decoration: none; 
+    background: #e2edf4;
+  border-bottom: 2px solid #184d60;
+}
+
+[aria-current="page"] {
+  background: #e2edf4;
+  border-bottom: 2px solid #184d60;
+}
 main { padding-block: 2rem; }
 
 .intro {
