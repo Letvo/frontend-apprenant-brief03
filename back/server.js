@@ -25,6 +25,7 @@ app.use(express.json());
 
 // Sert les fichiers statiques du front (HTML, CSS, JS, images, data)
 // __dirname = dossier back/, donc ".." = racine du projet
+//Pour le moment optionnel, mais utile pour le front en dev (Live Server) :
 const FRONT_DIR = path.join(__dirname, "..");
 app.use(express.static(FRONT_DIR));
 
