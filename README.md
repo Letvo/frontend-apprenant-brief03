@@ -15,9 +15,10 @@ frontend_apprenant/
 ├── styles.css
 ├── accueil.js
 ├── epidemies.js
-├── data/epidemies.json
-├── images/veille-sanitaire.jpg
-├── images/SimplonTech.png
+├── favicon.ico
+├──── data/epidemies.json
+├──── images/veille-sanitaire.jpg
+├──── images/SimplonTech.png
 └── README.md
 ```
 
