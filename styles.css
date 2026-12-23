@@ -174,4 +174,76 @@ tbody tr:hover { background: #dbeafe; }
   color: #172a40;
   font-size: 1.1rem;
   box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+}
+
+/* Configuration du Formulaire de contact */
+
+.form { 
+  margin-block-top: 20px;
+  width: 600px;
+  height: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  border: 4px solid #d5e0eb;
+  font-size: 0.95rem;
+  background: #f5f8fb;
+  padding: 0.4rem 0.6rem;
+  border-radius: 50px;
+  
+}
+.messageA{ /*phrase de message*/
+  width: 500px;
+  height: 200px;
+  padding: 0.4rem 0.6rem;
+  border-radius: 50px;
+
+/*input nom*/
+}
+input.nom{ 
+  width: 200px;
+  height: 30px;
+  border: 2px solid #172a40;
+  border-radius: 5px;
+  padding: 0.4rem 0.6rem;
+}
+/*input prénom*/
+input.prénom{ 
+  width: 300px;
+  height: 30px;
+  border: 2px solid #172a40;
+  border-radius: 5px;
+  padding: 0.4rem 0.6rem;
+}
+/*input email*/
+ 
+input.email{
+   width: 400px;
+  height: 30px;
+  border: 2px solid #172a40;
+  border-radius: 5px;
+  padding: 0.4rem 0.6rem;
+}
+/*input message*/
+textarea.message{
+  width: 500px;
+  height: 200px;
+  border: 2px solid #172a40;
+  border-radius: 5px;
+  padding: 0.4rem 0.6rem;
+}
+
+.bouton{
+  margin-top: 10px;
+  width: 100px;
+  height: 40px;
+  margin:auto
+  border: 2px solid #172a40;
+  border-radius: 5px;
+  padding: 0.4rem 0.6rem;
+  background-color: #184d60;
+  color: white;
 }
