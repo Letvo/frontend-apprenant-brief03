@@ -179,14 +179,13 @@ tbody tr:hover { background: #dbeafe; }
 
 }
 
-<<<<<<< HEAD
+
 /* Configuration du Formulaire de contact */
 
 .form { 
-
+  margin: auto;
   width: 600px;
-  height: 700px;
-  margin: 0 auto;
+  height: 750px;
   display: flex;
   flex-direction: column;
   border: 4px solid #d5e0eb;
@@ -196,7 +195,9 @@ tbody tr:hover { background: #dbeafe; }
   border-radius: 50px;
   
 }
-.messageA{ /*phrase de message*/
+
+/*phrase de message*/
+.messageA{ 
   width: 500px;
   height: 200px;
   padding: 0.4rem 0.6rem;
@@ -237,18 +238,18 @@ textarea.message{
   padding: 0.4rem 0.6rem;
 }
 
+
 .bouton{
-  margin-top: 10px;
+  margin-top: 20px;
   width: 100px;
   height: 40px;
-  margin:auto
   border: 2px solid #172a40;
   border-radius: 5px;
   padding: 0.4rem 0.6rem;
   background-color: #184d60;
   color: white;
 }
-=======
+
 /*======================== style simulation ========================= */
 .grille { display: grid; grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr); gap: 1rem; align-items: start; }
 .carte { background: #fff; padding: 1.2rem; border: 1px solid #d5e0df; border-radius: .75rem; }
