@@ -175,3 +175,41 @@ tbody tr:hover { background: #dbeafe; }
   font-size: 1.1rem;
   box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
 }
+
+/*======================== style simulation ========================= */
+.grille { display: grid; grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr); gap: 1rem; align-items: start; }
+.carte { background: #fff; padding: 1.2rem; border: 1px solid #d5e0df; border-radius: .75rem; }
+
+.grille { display: grid; grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr); gap: 1rem; align-items: start; }
+.carte { background: #fff; padding: 1.2rem; border: 1px solid #d5e0df; border-radius: .75rem; }
+.champs { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .7rem; }
+.champs label { font-size: .88rem; font-weight: 600; }
+input, select, button { font: inherit; }
+input, select {
+    display: block; width: 100%; margin-top: .2rem; border: 1px solid #819a9a;
+    border-radius: .4rem; padding: .36rem .5rem; background: white; color: inherit;
+}
+button {
+    border: 1px solid transparent; border-radius: .45rem; padding: .55rem .85rem;
+    background: #0b625a; color: white; font-weight: 650; cursor: pointer;
+}
+button:hover { background: #104840; }
+button:disabled { opacity: .6; cursor: default; }
+:focus-visible { outline: 3px solid #005eaa; outline-offset: 3px; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.etat { margin: .9rem 0 0; color: #3e5e62; }
+.indicateurs {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: .45rem; margin: 0 0 1.3rem;
+}
+.indicateurs div { background: #eaf3f1; padding: .55rem .65rem; border-radius: .4rem; }
+.indicateurs dt { font-size: .83rem; color: #3e5e62; }
+.indicateurs dd { margin: .1rem 0 0; font-size: 1.2rem; font-weight: 700; }
+canvas { display: block; width: 100%; height: auto; background: #f7faf9; border-radius: .45rem; }
+.legende { display: flex; flex-wrap: wrap; gap: .35rem 1rem; list-style: none; padding: 0; margin: .6rem 0 0; font-size: .9rem; }
+.legende li::before { content: ""; display: inline-block; width: .9rem; height: .2rem; margin-right: .4rem; vertical-align: middle; background: currentColor; }
+.susceptibles { color: #155eb0; }
+.infectes { color: #a43828; }
+.retires { color: #126a43; }
+.note { margin-top: 1.2rem; color: #3e5e62; font-size: .9rem; }
+@media (max-width: 740px) { .grille { grid-template-columns: minmax(0, 1fr); } }

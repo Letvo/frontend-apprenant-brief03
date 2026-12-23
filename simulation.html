@@ -6,6 +6,8 @@
     <title>Simulation · Simplon Tech / ECDC</title>
     <link rel="icon" href="favicon.ico" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="./simulation.js" defer></script>
+
   </head>
   <body>
     <header class="entete">
@@ -52,6 +54,62 @@
           </li>
         </ul>
       </section>
+              <div class="grille">
+            <section class="carte" aria-labelledby="titre-parametres">
+                <h2 id="titre-parametres">Paramètres de simulation</h2>
+                <form id="parametres">
+                    <div class="champs">
+                        <label for="population">Population
+                            <input id="population" type="number" value="1000" min="1" max="1000000000" step="1" required>
+                        </label>
+                        <label for="infectes-initiaux">Infectés au jour 0
+                            <input id="infectes-initiaux" type="number" value="10" min="0" max="1000000000" step="1" required>
+                        </label>
+                        <label for="beta">Taux de transmission β
+                            <input id="beta" type="number" value="0.3" min="0" max="1" step="any" required>
+                        </label>
+                        <label for="gamma">Taux de retrait γ
+                            <input id="gamma" type="number" value="0.1" min="0" max="1" step="any" required>
+                        </label>
+                        <label for="duree">Durée (jours)
+                            <input id="duree" type="number" value="90" min="1" max="3650" step="1" required>
+                        </label>
+                        <label for="capacite">Lits disponibles
+                            <input id="capacite" type="number" value="20" min="0" max="1000000000" step="1" required>
+                        </label>
+                        <label for="taux-hospitalisation">Hospitalisation (%)
+                            <input id="taux-hospitalisation" type="number" value="10" min="0" max="100" step="any" required>
+                        </label>
+                    </div>
+                    <div class="actions">
+                        <button id="lancer" type="button">Lancer la simulation</button>
+                    </div>
+                </form>
+                <p id="etat" class="etat" role="status">En attente d’une simulation.</p>
+            </section>
+
+            <section class="carte" aria-labelledby="titre-resultats">
+                <h2 id="titre-resultats">Résultats</h2>
+                <dl class="indicateurs">
+                    <div><dt>Infectés au pic</dt><dd id="maximum">Non calculé</dd></div>
+                    <div><dt>Jour du pic</dt><dd id="jour-pic">Non calculé</dd></div>
+                    <div><dt>Premier jour de saturation</dt><dd id="premier-jour">Non calculé</dd></div>
+                    <div><dt>Jours de saturation</dt><dd id="jours-saturation">Non calculé</dd></div>
+                    <div><dt>Besoin maximal en lits</dt><dd id="besoin-max">Non calculé</dd></div>
+                    <div><dt>Population ayant été infectée</dt><dd id="pourcentage">Non calculé</dd></div>
+                </dl>
+                <h3>Évolution des populations</h3>
+                <canvas id="graphique" width="720" height="300" role="img"
+                    aria-label="Courbes des populations susceptibles, infectées et retirées, par jour">
+                    Le graphique nécessite un navigateur compatible avec Canvas.
+                </canvas>
+                <ul class="legende">
+                    <li class="susceptibles">Susceptibles (S)</li>
+                    <li class="infectes">Infectés (I)</li>
+                    <li class="retires">Retirés (R)</li>
+                </ul>
+            </section>
+        </div>
     </main>
     <footer class="pied">
       <div class="conteneur">
