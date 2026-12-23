@@ -1,9 +1,11 @@
 function afficherIndicateurs(epidemies) {
   let totalActives = 0;
+  let totalInfectes = 0;
   const zones = [];
 
   for (let i = 0; i < epidemies.length; i++) {
     const epidemie = epidemies[i];
+    totalInfectes += epidemie.nombreInfectes;
 
     // Une date de fin nulle indique que l’épidémie est encore active.
     if (epidemie.dateFin === null) {
@@ -19,6 +21,7 @@ function afficherIndicateurs(epidemies) {
   document.querySelector("#total-epidemies").textContent = epidemies.length;
   document.querySelector("#total-actives").textContent = totalActives;
   document.querySelector("#total-zones").textContent = zones.length;
+  document.querySelector("#total-infectes").textContent = totalInfectes;
 }
 
 async function chargerIndicateurs() {
