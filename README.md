@@ -101,6 +101,7 @@ frontend-apprenant-brief03/
 │   └── package-lock.json
 ├── data/
 │   └── epidemies.json       # Données fictives des signalements
+│   └── epidemies.db       # Vraie base de données fictives des signalements
 ├── images/
 │   ├── SimplonTech.png
 │   └── veille-sanitaire.jpg
@@ -126,7 +127,7 @@ frontend-apprenant-brief03/
    ```
 
    > Cette commande lit `back/package.json` et télécharge les dépendances dans `back/node_modules/`.
-   >
+
 2. **Démarrer le serveur** :
 
    ```bash
@@ -140,9 +141,11 @@ frontend-apprenant-brief03/
    ```
 
    Le terminal doit afficher quelque chose comme : `Serveur démarré sur http://localhost:3000`.
+
 3. **Ouvrir le site** dans le navigateur :
 
    [http://localhost:3000](http://localhost:3000)
+
 4. **Arrêter le serveur** : dans le terminal, appuyer sur `Ctrl + C`.
 
 > Important : les commandes `npm install` / `npm start` doivent être lancées **depuis le dossier `back/`** (là où se trouve `package.json`). Si vous êtes à la racine du projet, faites d’abord `cd back`.
@@ -151,9 +154,9 @@ Le serveur Express sert les fichiers du front et expose l’API.
 
 ## API disponible
 
-| Méthode | Route              | Description                              |
-| -------- | ------------------ | ---------------------------------------- |
-| GET      | `/api/epidemies` | Retourne la liste des épidémies (JSON) |
+| Méthode | Route            | Description                            |
+| ------- | ---------------- | -------------------------------------- |
+| GET     | `/api/epidemies` | Retourne la liste des épidémies (JSON) |
 
 Test rapide (dans un autre terminal, serveur lancé) :
 
